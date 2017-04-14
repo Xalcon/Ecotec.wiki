@@ -2,7 +2,6 @@
 - [ ] Harvester
 - [ ] Planter
 - [ ] Fertilizer
-- [ ] 
 - [ ] Chronotyper
 - [ ] Breeder
 - [ ] Sloughterhouse
