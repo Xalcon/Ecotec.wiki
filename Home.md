@@ -47,6 +47,7 @@ Contains all blocks and machines for agriculture (Farming, Harvesting)
   - [ ] Industrialcraft2 EU
 - [ ] Performance Optimizations
   - [ ] Custom PacketHandler for partial machine updates
+- [ ] Implement data driven registries for planter, harvester, rancher, etc
 
 ## Mod Integration
 - [x] Vanilla Minecraft *(95% implemented, vines and cocoa missing)*
