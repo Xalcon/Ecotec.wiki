@@ -23,7 +23,7 @@ Contains all blocks and machines for agriculture (Farming, Harvesting)
 - [x] Conveyor Belts - *Move around entities*
   - Blacklist via registry
   - Fix derpiness on elevation
-- [ ] Deep Storage Unit - *Bulk storage for a single item type*
+- [x] Deep Storage Unit - *Bulk storage for a single item type*
 - [ ] Liquicrafter - *Craftingtable with integrated tanks to allow crafting without needing millions of buckets*
 
 ### Machines
@@ -36,12 +36,12 @@ Contains all blocks and machines for agriculture (Farming, Harvesting)
 - [ ] Safari Net Cannon
 
 ## World Gen
-- [ ] Rubber Trees
+- [x] Rubber Trees (needs better world gen, but we have trees!)
 
 ## General Features
 - [ ] Machine Upgrades (Range, Speed?)
 - [ ] Power Integration
-  - [ ] Forge Energy
+  - [x] Forge Energy (Implemented but not used yet)
   - [ ] Tesla
   - [ ] Redstone Flux
   - [ ] Industrialcraft2 EU
