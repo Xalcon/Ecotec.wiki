@@ -45,8 +45,8 @@ Contains all blocks and machines for agriculture (Farming, Harvesting)
   - [ ] Tesla
   - [ ] Redstone Flux
   - [ ] Industrialcraft2 EU
-- [ ] Performance Optimizations
-  - [ ] Custom PacketHandler for partial machine updates
+- [x] Performance Optimizations
+  - [x] Custom PacketHandler for partial machine updates
 - [ ] Implement data driven registries for planter, harvester, rancher, etc
 
 ## Mod Integration
